@@ -26,7 +26,8 @@ It is organized so that you can copy and run the commands from each chapter dire
 │   ├── Appendix C. Using Claude.ai Chat.pdf
 │   ├── Appendix D. Installing Claude Code.pdf
 │   ├── Appendix E. Basic Usage of Claude Code.pdf
-│   └── Appendix F. Installing Python (pyenv).pdf
+│   ├── Appendix F. Installing Python (pyenv).pdf
+│   └── Appendix G. Fixing Ollama Image Generation Errors.pdf
 ├── MyIconShop/               # Real-world icon pack samples (2 sets: minimal / pink 3d)
 │   ├── prompts/              # The prompts used to generate the images in images/
 │   ├── images/                # Images generated with flux2-klein from those prompts
@@ -150,6 +151,7 @@ If this is your first time setting up an environment, read the appendix PDFs bel
 | Appendix D | Installing Claude Code |
 | Appendix E | Basic Usage of Claude Code |
 | Appendix F | Installing Python (pyenv) |
+| Appendix G | Fixing Ollama Image Generation Errors |
 
 ---
 
