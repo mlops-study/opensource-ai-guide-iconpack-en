@@ -15,7 +15,7 @@ cd ~/book-practice/Chapter04
 
 ## 4.2 Generating Prompts in Chat
 
-### 4.2.2 One Line of Korean → a Finished English Prompt
+### 4.2.2 One Message → a Finished English Prompt
 
 ```bash
 ollama run x/flux2-klein:4b "minimalist coffee cup icon, flat vector design, pastel pink and beige color palette, clean simple lines, white background, no shadows, no gradients, no texture, cute modern aesthetic, suitable for digital planner stickers, isolated icon, professional icon design, sharp edges"
